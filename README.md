@@ -1,67 +1,63 @@
-# Hi, I'm Ivan 👋
+# Hi 👋 I'm Ivan (holtendays)
 
-**Cybersecurity Student | Software Development | Defence Tech Enthusiast**
+### Cybersecurity Student | UAV & Defence Tech Enthusiast
 
-## About Me
+## 👨‍💻 About Me
 
-I am a fourth-year Cybersecurity student at Lviv Polytechnic
-National University with a background in software development.
+I'm a fourth-year Cybersecurity student at Lviv Polytechnic National University, Ukraine, with a background in software development.
 
-I am interested in network security, Linux systems, secure
-communications, drone technologies, and critical infrastructure
-protection.
+My main interests include cybersecurity, computer networks, unmanned aerial vehicles (UAVs), and modern defence technologies. I'm particularly interested in the intersection of cybersecurity and unmanned systems, including secure communications and critical infrastructure protection.
 
-My experience in web development helps me understand software
-systems from both development and security perspectives.
+My journey in software development started in 2020 with HTML and CSS. I later expanded my technical background with JavaScript, TypeScript, and React.
 
-I am currently expanding my practical cybersecurity skills
-and exploring modern defence technologies.
-
-## Technical Skills
+Currently, I'm developing my practical cybersecurity skills and exploring UAV and embedded technologies.
 
 ### Cybersecurity & Networking
 
-- Computer networking
-- TCP/IP and OSI models
-- Network security fundamentals
-- Cryptography fundamentals
-- Linux
+- Computer Networks & Network Protocols
+- Network Security
+- Cryptography
+- Web Application Security
+- Network Traffic Analysis
+- Authentication & Access Control
 
-### Programming & Software Development
+### Programming & Development
 
-- Python
-- JavaScript (ES6+)
-- TypeScript
+- JavaScript (ES6+) & TypeScript
+- Bash Scripting
 - React
-- HTML5 & CSS3
-- Electron.js
 - REST APIs
+- Object-Oriented Programming
 
-### Tools & Technologies
+### Systems & Infrastructure
 
+- Linux (Ubuntu)
 - Git & GitHub
-- npm
-- Webpack
-- Babel
-- JSON
+- Docker
+- Virtualization
+- TCP/IP, DNS, HTTP/HTTPS
+- SSH
 
-## Areas of Interest
+## 🚁 UAV & Defence Technologies
 
-- Cybersecurity
-- Defence technologies
-- Unmanned aerial vehicles (UAVs)
-- Secure communication systems
-- Critical infrastructure protection
-- Embedded systems and IoT
+Areas I'm interested in and currently exploring:
 
-## Current Goals
+- UAV Systems & Architecture
+- Drone Communication Protocols
+- Wireless Communication Systems
+- Embedded Systems & IoT
+- UAV Cybersecurity
+- Critical Infrastructure Protection
+- Modern Defence Technologies
 
-- Develop practical cybersecurity skills
-- Participate in hackathons and CTF competitions
-- Explore UAV and defence-related technologies
-- Contribute to meaningful technology projects
+## 🎯 Current Focus
 
-## Languages
+- Developing practical cybersecurity skills
+- Participating in CTF competitions and hackathons
+- Exploring UAV and embedded technologies
+- Working on personal technical projects
 
-- Ukrainian
-- English
+## 🌍 Languages
+
+- Ukrainian (Native)
+- English (B1)
